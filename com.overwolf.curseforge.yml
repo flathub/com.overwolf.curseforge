@@ -31,9 +31,9 @@ modules:
     sources:
       - type: archive
         url: 
-          https://curseforge.overwolf.com/electron/linux/versions/1.328.0.43478/CurseForge-1.328.0-43478.tar.gz
+          https://curseforge.overwolf.com/electron/linux/versions/1.330.1.44697/CurseForge-1.330.1-44697.tar.gz
         sha512: 
-          1c7989ca21bdbf2dbbaa8dee56fb63928193636826e5320b51b94075c2e2aca5abdeeffe813f6fc4c0d61f275dde01c476241413daacce4fb1f35c4801ac3ca3
+          ca8e8bc0d6161cef2a8482bdcb616c935c2eb0d9b14b6b7b2e569a048e9edb76980c91c38fefceabf40e0c745f950ca168046a718002872b23a993d82fc3c160
         strip-components: 1
         only-arches: [x86_64]
         x-checker-data:
